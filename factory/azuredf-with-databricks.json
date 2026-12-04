@@ -1,0 +1,16 @@
+{
+	"name": "azuredf-with-databricks",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "spaincentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d06cd756-4758-4f4e-82db-4ea1c0c0a380",
+		"tenantId": "b170131d-5a71-4a78-b829-8c3e2055d164"
+	}
+}

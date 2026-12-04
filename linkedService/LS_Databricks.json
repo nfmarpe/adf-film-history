@@ -1,0 +1,14 @@
+{
+	"name": "LS_Databricks",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405606021543994.14.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/9fa23c84-dbc9-45b0-abca-119f3f0d4b44/resourceGroups/rg-databricks-course/providers/Microsoft.Databricks/workspaces/course-workspace",
+			"existingClusterId": "1110-180209-ivkeau1v"
+		}
+	}
+}
